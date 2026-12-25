@@ -37,6 +37,13 @@ Vehicle detection, tracking, and traffic-flow analytics with **YOLOv8, ByteTrack
   <img src="https://raw.githubusercontent.com/fayzliaqat/Computer-Vision-Detection-Segmentation/main/outputs/traffic/frames/frame_0191_tracked.png" alt="Vision Intelligence: vehicle detections, tracking IDs, and traffic-flow counts on real traffic footage" width="800" />
 </a>
 
+### [Campus Support Desk](https://github.com/fayzliaqat/Campus-Support-Desk-n8n)
+
+A local **multi-agent AI workflow** for student support tickets, with separate triage and reply-drafting agents, structured output validation, and a **human-in-the-loop approval gate**. Runs locally with Ollama and Docker Compose; rejected or expired reviews withhold the draft.
+
+**n8n · Ollama · Qwen2.5 · Docker Compose · Webhooks**  
+[Code, report and demo](https://github.com/fayzliaqat/Campus-Support-Desk-n8n)
+
 ### [Acoustic Language Identification](https://github.com/fayzliaqat/Acoustic-Language-Identification)
 
 Four-class speech classification for **Urdu, English, Urdu-English code-switched speech, and Arabic**. Built a dataset of **873 recordings**, extracted **13 MFCC features at 16 kHz**, and compared MLP, LSTM, and GRU models on **175 unseen test recordings**. The Streamlit interface runs the selected LSTM and displays per-class confidence.
@@ -54,6 +61,13 @@ A hybrid symbolic AI system that stores natural-language family facts in **Neo4j
 A damaged-document restoration prototype combining image preprocessing, damage detection, OCR bounding-box analysis, and contextual text reconstruction with an LLM. The interface presents the document, detected damage, OCR results, and reconstructed text.
 
 **OpenCV · PaddleOCR · LangChain · Mistral · Streamlit**
+
+### [Touchline Atlas](https://github.com/fayzliaqat/touchline-atlas)
+
+A football role classification application that predicts Defender, Midfielder, or Forward from ten player attributes. A Random Forest pipeline trained on the FIFA 22 Argentina outfield-player dataset achieved **84.97% accuracy** on a 173-player held-out test set (864 players overall). Includes reproducible training, validation, and interactive predictions.
+
+**Python · scikit-learn · Pandas · Streamlit**  
+[Try the live app](https://touchline-atlas.streamlit.app/)
 
 ### [Medical Insurance Cost Prediction](https://github.com/fayzliaqat/Medical-Insurance-Cost-Prediction)
 
@@ -74,23 +88,36 @@ A webhook-driven automation prototype connecting resume intake, Python text prep
 
 **Python · n8n · Webhooks · JSON · CSV**
 
+### [Pathfinding Intelligence](https://github.com/fayzliaqat/Pathfinding-Intelligence)
+
+Implemented **A* and Dijkstra from scratch** in Python and compared their search behavior with an interactive dashboard. Includes reproducible benchmarks from **320 recorded searches**, route validation, visualizations, and configurable obstacle grids.
+
+**Python · NumPy · Pandas · Matplotlib · Streamlit**
+
+### [ChargePool](https://github.com/fayzliaqat/ChargePool)
+
+An academic EV-charging and blockchain settlement prototype for simulating charging sessions, deposits, billing, payouts, refunds, and dispute handling using demo credits. Combines Solidity smart contracts with a React dashboard and Express API.
+
+**Solidity · Hardhat · React · Node.js · Express**  
+[Visit the landing page](https://chargepool.vercel.app/) · [Code and demo instructions](https://github.com/fayzliaqat/ChargePool)
+
 [Explore all repositories →](https://github.com/fayzliaqat?tab=repositories)
 
 ## Tools I work with
 
 | Area | Technologies |
 | :--- | :--- |
-| Programming | Python, SQL, C++, Cypher, Prolog |
+| Programming | Python, SQL, C++, Cypher, Prolog, Solidity |
 | Machine learning & deep learning | PyTorch, TensorFlow, Keras, scikit-learn, Transformers |
 | Vision, audio & data | OpenCV, PaddleOCR, YOLOv8, ByteTrack, Librosa, Pandas, NumPy, PySpark |
-| AI systems & automation | LangChain, Neo4j, knowledge graphs, n8n, REST APIs, webhooks |
-| Applications & development | Streamlit, Git, GitHub, Flutter, Dart, GetX, Firebase, Node.js, Express |
+| AI systems & automation | LangChain, Neo4j, knowledge graphs, n8n, Ollama, REST APIs, webhooks |
+| Applications & development | Streamlit, Flask, Git, GitHub, Docker, Flutter, Dart, GetX, Firebase, React, Node.js, Express, Hardhat |
 
 ## Experience
 
 | Role | Organisation | Period | Focus |
 | :--- | :--- | :--- | :--- |
-| AI/ML Engineer Intern · Agentic AI Engineer Intern | Zee Outsourcing Solutions | Sep 2026–Present | Mentored assignments in MLOps, deployment, autonomous agents, multi-agent workflows, and LLM orchestration. |
+| AI/ML Engineer Intern · Agentic AI Engineer Intern | Zee Outsourcing Solutions | Sep–Dec 2026 | Mentored assignments in MLOps, deployment, autonomous agents, multi-agent workflows, and LLM orchestration. |
 | AI/ML Engineer Intern | Progree | Sep–Oct 2026 | Practical AI projects, including vehicle detection, tracking, and traffic-flow analytics. |
 | Artificial Intelligence Intern | Big Brains | Aug–Sep 2026 | AI/ML tasks, preprocessing, model evaluation, and application development, including insurance cost prediction. |
 | Flutter Mobile App Development Intern | Big Brains | Aug–Sep 2026 | Flutter, GetX, MVC, Firebase, REST APIs, and CRUD workflows; completed with a **99% average score**. |
@@ -102,6 +129,7 @@ A webhook-driven automation prototype connecting resume intake, Python text prep
 
 | Credential | Issuer | Verification |
 | :--- | :--- | :--- |
+| IBM AI Developer Professional Certificate (10-course program) | IBM | [Certificate](https://coursera.org/verify/professional-cert/EJSOV2C7H4ZD) · [Digital badge](https://www.credly.com/badges/a7ad5ec3-c57e-403a-9b7a-68d2a31b09ef/public_url) |
 | Agentic AI Certified Foundations Associate | Oracle | [View credential](https://catalog-education.oracle.com/ords/certview/sharebadge?id=AC04238625F52F78322EBD34794E6506667C1ACB208D14DB41CA39F3FB27644F) |
 | AI Engineer for Data Scientists Associate | DataCamp | [View credential](https://www.datacamp.com/certificate/AEDS0010283827298) |
 | Neo4j Certified Professional | Neo4j GraphAcademy | [View credential](https://graphacademy.neo4j.com/c/b69a5e9e-16ab-4ad0-a077-b38efd2ef897) |
